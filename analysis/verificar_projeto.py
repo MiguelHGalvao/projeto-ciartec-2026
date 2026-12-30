@@ -22,7 +22,7 @@ for p in re.findall(r"fetch\('([^']+)'", "".join(f.read_text(encoding="utf-8") f
     elif not (R / p).exists(): avisos.append(f"opcional ausente: {p}")
 if C:
     for k, m in C["imagens"].items():
-        if not (R / m["src"]).exists(): avisos.append(f"foto pendente: {m['src']}")
+        if not (R / m["src"]).exists(): erros.append(f"visual ausente: {m['src']}")
         elif not (m["credit"] and m["source"] and m["alt"]): erros.append(f"foto {k}: falta credit/source/alt")
     def varre(o, cam=""):
         if isinstance(o, dict):

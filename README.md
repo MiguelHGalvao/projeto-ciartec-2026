@@ -3,6 +3,10 @@
 ## Sobre o projeto
 Experiência digital educativa sobre a **Oceania, com foco na Nova Zelândia**, que parte de uma pergunta: *se o clima muda para todos, por que os impactos não são iguais?* O visitante abre o site pelo QR Code do estande e percorre: Oceania → Nova Zelândia → Clima → Desigualdade → Soluções → Quiz → Fontes.
 
+**[Acessar a apresentação do projeto](https://projeto-ciartec-2026.miguelgalvao.com.br)** · [Metodologia e dados](analysis/README.md) · [Revisão técnica para 2027](docs/REVISAO-2027.md)
+
+Esta é uma experiência educacional colaborativa, não um estudo causal nem um modelo científico de previsão. Os gráficos usam seis observações agregadas com períodos identificados; a simulação é qualitativa e ilustrativa. A revisão de 2027 preserva a trilha, os dados originais, a identidade Oceanic Clarity e os créditos da equipe.
+
 ## Tecnologias
 HTML5, CSS3 e JavaScript puro, com conteúdo em JSON. Sem backend, banco de dados ou framework. O mapa da Oceania é SVG puro, sem biblioteca e **sem chave de API**: os contornos vêm de dados do Natural Earth (domínio público). Depois de gerar e enviar o `assets/geo/oceania.geojson` ao GitHub, o mapa não depende de nenhum serviço externo. Python (Pandas e Matplotlib) é usado **apenas para analisar dados**; nada de Python roda no site.
 
@@ -53,16 +57,32 @@ O projeto é um **site estático**: não há build, backend nem servidor Python 
 Abra o endereço `.pages.dev` no celular, **com rede móvel (4G)** e não só no Wi-Fi: navegue por todas as abas, abra um endereço direto (`.../#clima`), teste o botão voltar, o mapa, a simulação e o quiz até o resultado, confira as fotos e crie o QR Code a partir do endereço final.
 
 ## Mapa
-Mapa em SVG com quatro regiões (Australásia, Melanésia, Micronésia e Polinésia), países selecionáveis e a Nova Zelândia em destaque. Os contornos vêm de `assets/geo/oceania.geojson`. **Antes de publicar, gere esse arquivo uma vez, com internet:** `python analysis/preparar_mapa.py`, e envie-o ao GitHub. Sem ele, o mapa tenta baixar o contorno (110m, sem as ilhas menores) do pacote público world-atlas via jsDelivr; se isso também falhar, mostra só os pontos dos países. As regiões seguem o agrupamento convencional da ONU e não têm fronteira oficial. Fonte e licença: Natural Earth (domínio público), pacote world-atlas (ISC).
+Mapa SVG interativo com 14 países soberanos selecionados nas quatro sub-regiões da Oceania, incluindo Nauru. Contornos locais Natural Earth 1:50m, de domínio público, em `assets/geo/oceania.geojson`. Não há chamadas a CDNs ou APIs geográficas em tempo de execução. Se o recurso falhar, os marcadores permanecem disponíveis. Classificação M49 da ONU, sem representação integral dos territórios nem pretensão de precisão jurídica ou cartográfica.
+Reprodução: `python analysis/preparar_mapa.py CAMINHO_DO_GEOJSON_NATURAL_EARTH`. [Origem do GeoJSON](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson); blob Git consultado: `9d99f26dc470fcdbd08b062c813005acbdf73ccb`. [Licença Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/).
 
 ## Dados e fontes
-Cada dado do site tem valor, unidade, período, definição e fonte. Em `data/conteudo.json`, só itens com `"status": "publicado"` aparecem. O restante fica em `bruta` (pesquisa ainda não verificada) e só é visível com `?dev`. Para publicar um dado: confira na fonte original, registre período e definição e mude o status. As fontes ficam em `data/fontes.json` (com data de acesso). Fotos precisam de `credit`, `source` e `alt` em `imagens` (lista em `FOTOS.md`).
+Cada indicador tem valor, unidade, período, definição e IDs de fontes em `data/fontes.json`. A interface só mostra itens publicados; pesquisa bruta foi retirada do payload e preservada no histórico e no registro editorial. Não existe modo `?dev` como mecanismo de acesso. A data de consulta refere-se à revisão documental via índice web, não à validação de todos os dados brutos. Consulte [o registro editorial](docs/REGISTRO-EDITORIAL.md). A capa editorial gerada por IA é identificada como ilustração, não como fotografia documental. As fotos sem licença comprovada foram retiradas da proposta visual; consulte `FOTOS.md` para os requisitos de futuras imagens documentais.
 
 ## Análise de dados
 Python é usado para análise, não no site. **Pandas** organiza e trata os dados de `analysis/dados.csv` e calcula diferenças entre grupos; **Matplotlib** gera os gráficos em `assets/charts/` e `analisar_dados.py` escreve `data/graficos.json`. Um gráfico só é publicado quando todas as linhas estão `verificado` e com período preenchido; os resultados verificados são então lidos pelo frontend. Veja `analysis/README.md` e `VALIDACAO.md`.
 
+### Verificações automatizadas
+
+```sh
+python -m pip install -r analysis/requirements.txt
+python -m unittest discover -s tests -p test_qualidade.py -v
+python analysis/analisar_dados.py
+python analysis/verificar_projeto.py
+```
+
+A CI também verifica a sintaxe JavaScript e testa a navegação, o mapa sem CDN, a simulação, o quiz e os dados tabulares em Chromium a 390 px de largura. O resultado de cada execução fica na aba Actions; alterações não são consideradas homologadas antes de passar pelos testes e pela revisão editorial. Não é necessário adicionar um backend.
+
 ## Quiz
 Dez perguntas objetivas em `data/quiz.json`, com feedback e explicação a cada resposta. As opções são embaralhadas a cada tentativa (exceto nas perguntas numéricas, marcadas com `"fixo": true`). A pontuação é calculada a partir das respostas e fica só na memória da página (sem `localStorage`, sem coleta de dados). O resultado (X/10, percentual e mensagem conforme o desempenho, com a lista do que revisar) aparece só depois da última resposta, e "Refazer o quiz" zera tudo.
+
+## Estudo de caso profissional
+
+[Oceanic Clarity — estudo de caso](docs/ESTUDO-DE-CASO.md). Domínio planejado (ainda não publicado): `oceanicclarity.miguelgalvao.com.br`.
 
 ## Autoria e desenvolvimento
 **Desenvolvimento do aplicativo:** Miguel, responsável pela coordenação técnica e pela implementação do aplicativo web.
@@ -71,7 +91,7 @@ Dez perguntas objetivas em `data/quiz.json`, com feedback e explicação a cada 
 **Projeto:** CIARTEC 2026 — Oceanic Clarity.
 
 ## Créditos
-Grupo CIARTEC 2026: Isabelly Lavínia (Sociedade), Arthur e Naely (Política), Miguel (Economia), Ana Clara (Gênero), Gabriel (Educação), Gabriel e Naely (Clima). Créditos das fotos: em `data/conteudo.json`. Contornos do mapa: Natural Earth (domínio público), distribuídos no pacote world-atlas (licença ISC).
+Grupo CIARTEC 2026: Isabelly Lavínia (Sociedade), Arthur e Naely (Política), Miguel (Economia), Ana Clara (Gênero), Gabriel (Educação), Gabriel e Naely (Clima). Crédito da ilustração editorial: em `data/conteudo.json`. A pesquisa e os créditos originais permanecem preservados. A revisão técnica e visual de 2027 recebeu apoio do ChatGPT (OpenAI). Contornos do mapa: Natural Earth (domínio público), GeoJSON local selecionado na escala 1:50m.
 
 ## Licença e uso
 O **código-fonte** está sob a licença MIT (arquivo `LICENSE`). Os **textos e gráficos originais do grupo** podem ser reutilizados com crédito ao projeto (CC BY 4.0). **Fotografias, dados e contornos de terceiros não são cobertos** por essas licenças e mantêm as condições da fonte original, registradas em `data/conteudo.json`, `data/fontes.json` e `FOTOS.md`. Projeto desenvolvido para fins educacionais.

@@ -1,0 +1,10 @@
+# Deploy only the public frontend, not repository documentation or analysis.
+/*
+!/index.html
+!/assets/
+!/css/
+!/js/
+!/data/
+**/__pycache__/
+**/Thumbs.db
+**/.DS_Store

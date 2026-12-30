@@ -14,3 +14,6 @@ educacao.webp · estudantes/escola/universidade na NZ
 clima.webp · enchentes de Auckland ou Ciclone Gabrielle (2023)
 desigualdade.webp · territorio/infraestrutura/comunidade afetada
 solucoes.webp · restauracao ambiental, infraestrutura resiliente
+
+## Estado da proposta de revisão (2027)
+As fotografias anteriores não são reutilizadas na apresentação revisada: os links de busca não comprovam licenciamento. A capa atual é uma ilustração editorial gerada com IA, não uma fotografia documental. Para novas imagens reais: localizar o arquivo original, registrar autor, licença e URL direta, conferir direitos de uso e contexto. Não reutilizar material anterior até essa conferência.

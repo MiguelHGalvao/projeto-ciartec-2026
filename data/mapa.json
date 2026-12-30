@@ -1,6 +1,6 @@
 {
- "intro": "A Oceania costuma ser dividida em quatro regiões: Australásia, Melanésia, Micronésia e Polinésia. Toque em uma região para ver seus países e o que a ameaça. A Nova Zelândia, em âmbar, é o país estudado pelo projeto.",
- "fonte_geo": "Contornos: Natural Earth (domínio público), via pacote world-atlas. As regiões seguem o agrupamento convencional da ONU e não têm fronteira oficial.",
+ "intro": "Explore os 14 países soberanos selecionados da Oceania. As quatro sub-regiões seguem M49 (ONU); territórios não estão representados. Nova Zelândia, em âmbar, é o estudo de caso.",
+ "fonte_geo": "Contornos locais: Natural Earth 1:50m, domínio público. Generalizados, não são fronteiras oficiais. Agrupamento estatístico ONU M49.",
  "regioes": [
   {
    "id": "australasia",
@@ -15,7 +15,7 @@
     137,
     -33
    ],
-   "descricao": "Austrália e Nova Zelândia. Na classificação usada pela ONU, formam a Australásia: as duas economias de renda alta e maior peso da região.",
+   "descricao": "Austrália e Nova Zelândia, aqui representadas na sub-região M49 Austrália e Nova Zelândia. Outros territórios desta sub-região não aparecem.",
    "clima": "Calor extremo, secas e incêndios na Austrália; enchentes e ciclones na Nova Zelândia."
   },
   {
@@ -260,6 +260,18 @@
    "clima": "Ciclones e elevação do mar.",
    "desigualdade": "Ilhas pequenas têm pouca margem para se proteger.",
    "en": "Tonga"
+  },
+  {
+   "id": "nauru",
+   "nome": "Nauru",
+   "iso": "520",
+   "regiao": "micronesia",
+   "lon": 166.93,
+   "lat": -0.52,
+   "descricao": "País insular da Micronésia, conforme M49.",
+   "clima": "Ameaças costeiras variam conforme o local; pequenas ilhas enfrentam riscos de elevação do mar.",
+   "desigualdade": "A capacidade de adaptação depende da infraestrutura, do financiamento e das condições locais.",
+   "en": "Nauru"
   }
  ]
 }

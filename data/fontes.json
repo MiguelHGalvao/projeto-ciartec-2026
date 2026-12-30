@@ -1,210 +1,432 @@
 [
  {
+  "id": "censo",
   "instituicao": "Stats NZ",
-  "titulo": "Censo 2023: ascendência Māori e população",
+  "titulo": "2023 Census national and regional data",
   "ano": "2024",
-  "url": "https://www.stats.govt.nz/infographics/people-of-maori-descent-living-in-aotearoa-new-zealand/",
-  "acesso": "2026-10-09",
-  "sustenta": "População, etnia, ascendência e renda Māori"
+  "url": "https://www.stats.govt.nz/infographics/2023-census-national-and-regional-data/",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "População, etnia, ascendência"
  },
  {
+  "id": "conceitos",
   "instituicao": "Stats NZ",
-  "titulo": "Tábuas de vida nacionais e subnacionais: 2022–2024",
+  "titulo": "Māori and iwi population concepts",
+  "ano": "2025",
+  "url": "https://www.stats.govt.nz/methods/maori-and-iwi-population-concepts-in-the-2023-census/",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Diferença entre etnia e ascendência"
+ },
+ {
+  "id": "vida",
+  "instituicao": "Stats NZ",
+  "titulo": "National and subnational period life tables: 2022–2024",
   "ano": "2025",
   "url": "https://www.stats.govt.nz/information-releases/national-and-subnational-period-life-tables-2022-2024/",
-  "acesso": "2026-10-09",
-  "sustenta": "Expectativa de vida"
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Tábuas de vida"
  },
  {
+  "id": "saude",
+  "instituicao": "Ministry of Health",
+  "titulo": "Health and Independence Report 2025 — tabela 1 e privação",
+  "ano": "2026",
+  "url": "https://www.health.govt.nz/publications/health-and-independence-report-2025-online-version",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Expectativa de vida por etnia e sexo; NZDep"
+ },
+ {
+  "id": "lacey",
+  "instituicao": "Kōtuitui",
+  "titulo": "Distribuição da privação socioeconômica entre Māori e europeus",
+  "ano": "2026",
+  "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/kot2.70007",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "NZDep2023, decil 10"
+ },
+ {
+  "id": "mmp",
+  "instituicao": "Elections NZ",
+  "titulo": "What is MMP?",
+  "ano": "",
+  "url": "https://elections.nz/democracy-in-nz/what-is-new-zealands-system-of-government/what-is-mmp",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Votos e 120 cadeiras usuais"
+ },
+ {
+  "id": "eleicao",
+  "instituicao": "Elections NZ",
+  "titulo": "How are MPs elected?",
+  "ano": "",
+  "url": "https://elections.nz/democracy-in-nz/what-is-new-zealands-system-of-government/how-are-mps-elected",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Cadeiras adicionais"
+ },
+ {
+  "id": "registro",
+  "instituicao": "Elections NZ",
+  "titulo": "System of government",
+  "ano": "",
+  "url": "https://elections.nz/democracy-in-nz/what-is-new-zealands-system-of-government",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Registro obrigatório, voto facultativo"
+ },
+ {
+  "id": "maori-voto",
+  "instituicao": "Elections NZ",
+  "titulo": "Māori Electoral Option",
+  "ano": "",
+  "url": "https://elections.nz/democracy-in-nz/what-is-an-electoral-roll/what-is-the-maori-electoral-option",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Opção de registro eleitoral"
+ },
+ {
+  "id": "tratado",
+  "instituicao": "Ministry of Justice",
+  "titulo": "Te Tiriti o Waitangi",
+  "ano": "",
+  "url": "https://www.justice.govt.nz/about/learn-about-the-justice-system/how-the-justice-system-works/the-basis-for-all-law/treaty-of-waitangi/",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Tratado de 1840; versões inglesa e Māori"
+ },
+ {
+  "id": "representacao",
+  "instituicao": "Māori Law Review",
+  "titulo": "2023 General Election and government formation",
+  "ano": "2023",
+  "url": "https://maorilawreview.co.nz/2023/12/2023-general-election-and-government-formation/",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "33 deputados de ascendência Māori no resultado de 2023"
+ },
+ {
+  "id": "pib-jun",
   "instituicao": "Stats NZ",
-  "titulo": "Gross domestic product: June 2026 quarter",
+  "titulo": "Gross domestic product: June 2026 quarter (divulgação original)",
   "ano": "2026",
   "url": "https://www.stats.govt.nz/information-releases/gross-domestic-product-june-2026-quarter/",
-  "acesso": "2026-10-09",
-  "sustenta": "PIB"
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Versão original divulgada em setembro"
  },
  {
+  "id": "pib-revisado",
+  "instituicao": "Stats NZ",
+  "titulo": "Economic snapshot: September 2026 quarter",
+  "ano": "2026",
+  "url": "https://www.stats.govt.nz/news/economic-snapshot-fuel-prices-fall-in-september-2026-quarter-but-remain-higher-than-a-year-ago/",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "PIB revisado: junho 0,0% trimestral e 1,5% anual; setembro 0,3% e 1,7%"
+ },
+ {
+  "id": "mpi",
+  "instituicao": "MPI",
+  "titulo": "Situation and Outlook for Primary Industries (SOPI), junho 2026, tabela 1",
+  "ano": "2026",
+  "url": "https://www.mpi.govt.nz/dmsdocument/72076/direct",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Previsão de exportações de alimentos e fibras e laticínios"
+ },
+ {
+  "id": "comercio",
   "instituicao": "Stats NZ",
   "titulo": "International trade: June 2026 quarter",
   "ano": "2026",
   "url": "https://www.stats.govt.nz/information-releases/international-trade-june-2026-quarter/",
-  "acesso": "2026-10-09",
-  "sustenta": "Exportações e importações"
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Comércio de bens e serviços"
  },
  {
+  "id": "tecnologia",
+  "instituicao": "NZTE",
+  "titulo": "Solutions Insights: Deep-tech",
+  "ano": "2024",
+  "url": "https://www.nzte.govt.nz/blog/solutions-insights-october-deep-tech",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Exportações de tecnologia, segundo NZTE citando Stats NZ"
+ },
+ {
+  "id": "renda",
+  "instituicao": "Stats NZ",
+  "titulo": "2023 Census — People of Māori descent",
+  "ano": "2025",
+  "url": "https://www.stats.govt.nz/assets/2023-Census/People-of-Maori-descent-living-in-Aotearoa-New-Zealand-English-version.pdf",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Renda mediana de pessoas de ascendência Māori 15+"
+ },
+ {
+  "id": "renda-total",
+  "instituicao": "Stats NZ",
+  "titulo": "Māori, place and ethnic group summaries",
+  "ano": "2023",
+  "url": "https://tools.summaries.stats.govt.nz/ethnic-group/maori",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Renda mediana da população total (15+); etnia distinta de ascendência"
+ },
+ {
+  "id": "gini2020",
+  "instituicao": "OECD",
+  "titulo": "Addressing Inequality in Budgeting: New Zealand",
+  "ano": "2024",
+  "url": "https://www.oecd.org/en/publications/addressing-inequality-in-budgeting_ea80d61d-en/full-report/component-11.html",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Gini de mercado e disponível em 2020"
+ },
+ {
+  "id": "oecd2026",
+  "instituicao": "OECD",
+  "titulo": "Economic Surveys: New Zealand 2026 — basic statistics",
+  "ano": "2026",
+  "url": "https://www.oecd.org/en/publications/2026/05/oecd-economic-surveys-new-zealand-2026_27daa8d8/full-report/basic-statistics-of-new-zealand-2024_41d10b94.html",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Gini e pobreza relativa em 2022; PISA 2022"
+ },
+ {
+  "id": "turismo",
   "instituicao": "Stats NZ",
   "titulo": "International travel: June 2026",
   "ano": "2026",
   "url": "https://www.stats.govt.nz/information-releases/international-travel-june-2026/",
-  "acesso": "2026-10-09",
-  "sustenta": "Visitantes estrangeiros"
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Chegadas de visitantes (não pessoas únicas)"
  },
  {
+  "id": "mbie",
+  "instituicao": "MBIE",
+  "titulo": "Digital technologies sector overview",
+  "ano": "",
+  "url": "https://www.mbie.govt.nz/business-and-employment/economic-growth/digital-policy/digital-technologies-industry-transformation-plan-2/sector-overview",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Valor agregado estimado em 2021"
+ },
+ {
+  "id": "ipu",
+  "instituicao": "IPU Parline",
+  "titulo": "New Zealand — Data on women",
+  "ano": "",
+  "url": "https://data.ipu.org/parliament/nz/NZ-LC01/data-on-women/",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Série histórica de participação parlamentar"
+ },
+ {
+  "id": "salarios",
   "instituicao": "Stats NZ",
   "titulo": "Labour market statistics (income): June 2026 quarter",
   "ano": "2026",
   "url": "https://www.stats.govt.nz/information-releases/labour-market-statistics-income-june-2026-quarter/",
-  "acesso": "2026-10-09",
-  "sustenta": "Diferença salarial e salário semanal por gênero"
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Medianas por hora e semana; diferença por sexo"
  },
  {
-  "instituicao": "Ministry for Primary Industries",
-  "titulo": "Situation and Outlook for Primary Industries (SOPI), junho de 2026",
-  "ano": "2026",
-  "url": "https://www.mpi.govt.nz/resources-and-forms/economic-intelligence/situation-and-outlook-for-primary-industries",
-  "acesso": "2026-10-09",
-  "sustenta": "Exportações de alimentos, fibras e laticínios"
- },
- {
-  "instituicao": "MBIE",
-  "titulo": "Digital technologies industry transformation plan: sector overview",
-  "ano": "",
-  "url": "https://www.mbie.govt.nz/business-and-employment/economic-growth/digital-policy/digital-technologies-industry-transformation-plan-2/sector-overview",
-  "acesso": "2026-10-09",
-  "sustenta": "Valor agregado das tecnologias digitais"
- },
- {
-  "instituicao": "NZTE",
-  "titulo": "Solutions Insights: Deep-tech",
-  "ano": "",
-  "url": "https://www.nzte.govt.nz/blog/solutions-insights-october-deep-tech",
-  "acesso": "2026-10-09",
-  "sustenta": "Exportações de tecnologia (Stats NZ)"
- },
- {
-  "instituicao": "OECD",
-  "titulo": "Addressing Inequality in Budgeting: o caso da Nova Zelândia",
-  "ano": "",
-  "url": "https://oecd.org/en/publications/addressing-inequality-in-budgeting_ea80d61d-en/full-report/component-11.html",
-  "acesso": "2026-10-09",
-  "sustenta": "Gini antes e depois de impostos"
- },
- {
-  "instituicao": "OECD",
-  "titulo": "PISA 2022 Results: Country Notes: New Zealand",
-  "ano": "2023",
-  "url": "https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/new-zealand_33941739-en",
-  "acesso": "2026-10-09",
-  "sustenta": "Desempenho no PISA 2022"
- },
- {
-  "instituicao": "Ministry of Education",
-  "titulo": "The Equity Index (EQI)",
-  "ano": "",
-  "url": "https://education.govt.nz/news/the-equity-index-eqi",
-  "acesso": "2026-10-09",
-  "sustenta": "Equity Index e seus 37 fatores"
- },
- {
-  "instituicao": "Education Counts",
-  "titulo": "Tertiary participation e Tertiary achievement and attainment",
-  "ano": "2026",
-  "url": "https://www.educationcounts.govt.nz/statistics/tertiary-participation",
-  "acesso": "2026-10-09",
-  "sustenta": "Matrículas, conclusão e qualificação superior"
- },
- {
-  "instituicao": "IPU Parline",
-  "titulo": "New Zealand: House of Representatives, dados sobre mulheres",
-  "ano": "2025",
-  "url": "https://data.ipu.org/parliament/NZ/NZ-LC01/data-on-women/",
-  "acesso": "2026-10-09",
-  "sustenta": "Mulheres no Parlamento"
- },
- {
+  "id": "cuidado",
   "instituicao": "UN Women",
-  "titulo": "Women Count: New Zealand country fact sheet",
+  "titulo": "New Zealand country fact sheet",
   "ano": "",
   "url": "https://data.unwomen.org/country/new-zealand",
-  "acesso": "2026-10-09",
-  "sustenta": "Tempo de trabalho não remunerado"
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Percentuais históricos de trabalho não remunerado; data de referência não confirmada"
  },
  {
-  "instituicao": "Treasury NZ (via governo)",
-  "titulo": "Government rules out cyclone levy in no-frills Budget",
+  "id": "escola",
+  "instituicao": "Ministry of Education",
+  "titulo": "Our education system",
+  "ano": "",
+  "url": "https://www.education.govt.nz/our-work/about-us/education-new-zealand/our-education-system",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Escolaridade obrigatória de 6 a 16 anos"
+ },
+ {
+  "id": "escola-gratis",
+  "instituicao": "Ministry of Education",
+  "titulo": "Primary and secondary education",
+  "ano": "",
+  "url": "https://www.education.govt.nz/our-work/about-us/education-new-zealand/our-education-system/primary-and-secondary-education",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Ensino estatal gratuito e etapas"
+ },
+ {
+  "id": "eqi",
+  "instituicao": "Education Counts",
+  "titulo": "Schooling Equity Index",
+  "ano": "",
+  "url": "https://www.educationcounts.govt.nz/data-services/code-sets-and-classifications/the-equity-index",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "37 variáveis; não é avaliação de qualidade da escola"
+ },
+ {
+  "id": "terciario",
+  "instituicao": "Education Counts",
+  "titulo": "Tertiary participation",
+  "ano": "2026",
+  "url": "https://www.educationcounts.govt.nz/statistics/tertiary-participation",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Estudantes em ensino terciário formal de provedores em 2025"
+ },
+ {
+  "id": "clima-antigo",
+  "instituicao": "Ministry for the Environment",
+  "titulo": "The science linking extreme weather and climate change",
   "ano": "2023",
-  "url": "https://www.beehive.govt.nz/release/government-rules-out-cyclone-levy-no-frills-budget",
-  "acesso": "2026-10-09",
-  "sustenta": "Estimativa de danos de Gabrielle e das enchentes de Auckland"
+  "url": "https://environment.govt.nz/news/the-science-linking-extreme-weather-and-climate-change/",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Aquecimento de 1909 a 2016"
  },
  {
-  "instituicao": "Manaaki Whenua / Ministry for the Environment",
+  "id": "clima2026",
+  "instituicao": "Ministry for the Environment / Stats NZ",
+  "titulo": "Our Atmosphere and Climate 2026",
+  "ano": "2026",
+  "url": "https://environment.govt.nz/publications/our-atmosphere-and-climate-2026/",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Aquecimento até 2025 e cenários de temperatura e mar"
+ },
+ {
+  "id": "danos",
+  "instituicao": "Treasury via Beehive",
+  "titulo": "Flood and Cyclone recovery package covers the basics",
+  "ano": "2023",
+  "url": "https://www.beehive.govt.nz/release/flood-and-cyclone-recovery-package-covers-basics",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Estimativa de danos dos dois eventos, não custo total da recuperação"
+ },
+ {
+  "id": "deslizamentos",
+  "instituicao": "Ministry for the Environment / Manaaki Whenua",
   "titulo": "Report provides useful data about East Coast landslides",
   "ano": "2023",
   "url": "https://environment.govt.nz/news/report-provides-useful-data-about-east-coast-landslides/",
-  "acesso": "2026-10-09",
-  "sustenta": "Mais de 300 mil deslizamentos"
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Avaliação rápida por satélite"
  },
  {
-  "instituicao": "GNS Science / GeoNet",
-  "titulo": "Over 140k landslides mapped following Cyclone Gabrielle",
-  "ano": "2023",
-  "url": "https://geonet.org.nz/news/4OeHpYPDO4f19HicJA0Lj7",
-  "acesso": "2026-10-09",
-  "sustenta": "Mapeamento de deslizamentos"
+  "id": "geonet",
+  "instituicao": "GeoNet",
+  "titulo": "Landslide Monitoring & Projects",
+  "ano": "",
+  "url": "https://www.geonet.org.nz/landslide/historic-projects",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Deslizamentos mapeados e evento em fevereiro de 2023"
  },
  {
-  "instituicao": "Ministry for the Environment",
-  "titulo": "Aotearoa New Zealand climate change projections guidance",
+  "id": "m49",
+  "instituicao": "UN Statistics Division",
+  "titulo": "M49 – overview",
+  "ano": "",
+  "url": "https://unstats.un.org/unsd/methodology/m49/overview/",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Classificação estatística das quatro sub-regiões; inclui territórios"
+ },
+ {
+  "id": "ipcc",
+  "instituicao": "IPCC",
+  "titulo": "AR6 WGI, capítulo 12",
   "ano": "2021",
-  "url": "https://environment.govt.nz/assets/publications/Climate-Change-Projections-Guidance-FINAL.pdf",
-  "acesso": "2026-10-09",
-  "sustenta": "Aquecimento de 1,1 °C"
+  "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-12/",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Riscos climáticos e nível do mar em pequenas ilhas"
  },
  {
+  "id": "ipcc-adaptacao",
+  "instituicao": "IPCC",
+  "titulo": "AR6 WGII, figura 15.4",
+  "ano": "2022",
+  "url": "https://www.ipcc.ch/report/ar6/wg2/figures/chapter-15/figure-15-004/",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Serviços ecossistêmicos e redução de riscos"
+ },
+ {
+  "id": "unesco",
+  "instituicao": "UNESCO",
+  "titulo": "Asia and the Pacific",
+  "ano": "2026",
+  "url": "https://www.unesco.org/en/links/asia-pacific",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Diversidade linguística e cultural do Pacífico"
+ },
+ {
+  "id": "adaptacao",
+  "instituicao": "Climate Change Commission",
+  "titulo": "First national adaptation plan progress assessment",
+  "ano": "2024",
+  "url": "https://www.climatecommission.govt.nz/news-and-events/news/climate-change-commission-delivers-first-national-adaptation-plan-progress-assessment/",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Avaliação de 2024: adaptação insuficiente em escala e ritmo"
+ },
+ {
+  "id": "idmc",
   "instituicao": "IDMC",
-  "titulo": "New Zealand: disaster resilience and tailored responses mitigate impact of Cyclone Gabrielle",
-  "ano": "2023",
-  "url": "https://www.internal-displacement.org/spotlights/new-zealand-disaster-resilience-and-tailored-responses-mitigate-impact-of-cyclone-gabrielle/",
-  "acesso": "2026-10-09",
-  "sustenta": "Famílias Māori entre os domicílios danificados em Wairoa"
+  "titulo": "Global Report on Internal Displacement 2024 — Spotlight New Zealand",
+  "ano": "2024",
+  "url": "https://api.internal-displacement.org/sites/default/files/publications/documents/IDMC-GRID-2024-Global-Report-on-Internal-Displacement.pdf#page=37",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Danos residenciais em Wairoa e categorização de risco"
  },
  {
+  "id": "auckland",
   "instituicao": "Auckland Council",
-  "titulo": "Categorisation update, 19 February 2025",
+  "titulo": "Categorisation update – 19 February 2025",
   "ano": "2025",
   "url": "https://ourauckland.aucklandcouncil.govt.nz/news/2025/02/categorisation-update-19-february-2025/",
-  "acesso": "2026-10-09",
-  "sustenta": "Imóveis na Categoria 3 em Auckland"
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "1.008 propriedades em categoria 3 naquele recorte"
  },
  {
-  "instituicao": "Kōtuitui: New Zealand Journal of Social Sciences Online",
-  "titulo": "Lacey (2026): privação socioeconômica entre Māori e europeus, 1991, 2001 e 2023",
-  "ano": "2026",
-  "url": "https://rsnz.onlinelibrary.wiley.com/doi/full/10.1002/kot2.70007",
-  "acesso": "2026-10-09",
-  "sustenta": "Parcela dos Māori nas áreas mais privadas"
- },
- {
-  "instituicao": "NZ Parliament / Elections NZ",
-  "titulo": "Sistema eleitoral MMP e registros eleitorais",
+  "id": "lingua",
+  "instituicao": "Te Ara Encyclopedia of New Zealand",
+  "titulo": "Te reo Māori – the Māori language",
   "ano": "",
-  "url": "https://www.parliament.nz",
-  "acesso": "",
-  "sustenta": "MMP, Parlamento e instituições"
+  "url": "https://teara.govt.nz/en/te-reo-maori-the-maori-language/page-1",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Reconhecimento do te reo Māori em 1987"
  },
  {
-  "instituicao": "Ministry of Education",
-  "titulo": "Sistema educacional e idades de escolaridade",
+  "id": "mapa",
+  "instituicao": "Natural Earth",
+  "titulo": "Admin 0 countries, 1:50m",
   "ano": "",
-  "url": "https://www.education.govt.nz",
-  "acesso": "",
-  "sustenta": "Idades e etapas de ensino"
- },
- {
-  "instituicao": "IPCC",
-  "titulo": "Relatórios sobre Pacífico e pequenas ilhas",
-  "ano": "",
-  "url": "https://www.ipcc.ch",
-  "acesso": "",
-  "sustenta": "Impactos nas ilhas do Pacífico"
- },
- {
-  "instituicao": "UNESCO",
-  "titulo": "Diversidade cultural e natural da Oceania",
-  "ano": "",
-  "url": "https://www.unesco.org",
-  "acesso": "",
-  "sustenta": "Diversidade da região"
+  "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+  "acesso": "2026-12-30",
+  "modo_consulta": "Pesquisa documental via índice web; trechos da publicação consultados",
+  "sustenta": "Domínio público. Contornos generalizados, não limites legais"
  }
 ]

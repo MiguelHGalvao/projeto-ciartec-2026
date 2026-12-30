@@ -43,8 +43,10 @@ const LAB = `<div class="sim" id="sim-box">
 
 function storm() {
   const sl = document.getElementById('sl');
-  if (!sl) return;
-  const g = id => document.getElementById(id);
+  if (!sl) return () => {};
+  const root = sl.closest('#sim-box');
+  const g = id => root.querySelector('#' + id);
+  let active = true;
   let animId = null; // cancela animação em andamento
 
   // Gera gotas de chuva cobrindo a largura do SVG
@@ -147,6 +149,7 @@ function storm() {
     const duration = 4800;
 
     const frame = now => {
+      if (!active) return;
       const p = Math.min(1, (now - t0) / duration);
       // Ease-in-out suave
       const eased = p < 0.5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;
@@ -161,5 +164,10 @@ function storm() {
       }
     };
     animId = requestAnimationFrame(frame);
+  };
+  return () => {
+    active = false;
+    if (animId != null) cancelAnimationFrame(animId);
+    animId = null;
   };
 }
