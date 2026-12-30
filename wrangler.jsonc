@@ -3,5 +3,7 @@
   "compatibility_date": "2026-12-30",
   "assets": {
     "directory": "."
-  }
+  },
+  "preview_urls": true,
+  "previews": {}
 }
