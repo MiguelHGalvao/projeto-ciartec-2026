@@ -37,3 +37,12 @@ As seis observações estão consistentes com os resultados recuperados das font
 - A tipografia passou a utilizar fontes do sistema, evitando chamadas externas de fontes. Indicador de progresso com semântica acessível, tabelas roláveis com foco, links e alvos táteis, movimento reduzido.
 - A geração do contorno local não pôde ser concluída porque o ambiente local não resolveu o DNS do distribuidor. A versão proposta mantém o comportamento anterior de fallback; a pendência de mapa offline e a revisão individual de fontes e perguntas permanecem abertas.
 - A revisão não modifica a atribuição da pesquisa original nem os dados dos gráficos. Não substitui revisão editorial ou homologação da equipe.
+
+## Revisão científica e mapa local — 30/12/2026
+
+- 31 cartões de indicadores com referências por ID e unidade/período explícitos; 43 fontes com data de consulta via índice web; 10 perguntas do quiz com fontes e melhor delimitação temporal.
+- PIB de junho corrigido conforme revisão de dezembro (1,5% no ano encerrado, 0,0% trimestral); aquecimento histórico e dados até 2025 separados; Gini/pobreza relativa de 2022 rastreados. Limitadas afirmações complementares sem corroborar número ou unidade.
+- 14 países soberanos no mapa local (incluindo Nauru). GeoJSON Natural Earth 1:50m, domínio público, origem Git blob `9d99f26dc470fcdbd08b062c813005acbdf73ccb`; não depende de CDN. Contornos generalizados não representam todos os territórios nem limites oficiais.
+- Retirada da pesquisa bruta e dos nomes dos pesquisadores do payload público; autoria original preservada no README e histórico. As notas históricas de pesquisa permanecem no registro editorial público e não contêm informação pessoal adicional.
+- [Registro editorial](REGISTRO-EDITORIAL.md) e [estudo de caso profissional](ESTUDO-DE-CASO.md) preparados. Domínio proposto aprovado pelo coordenador: oceanicclarity.miguelgalvao.com.br (sem alteração de DNS).
+- Validação de integridade, testes editoriais e capturas de navegador; a revisão não equivale à reprodução integral de todas as bases primárias, nem substitui homologação da equipe.

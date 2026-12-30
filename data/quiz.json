@@ -9,7 +9,11 @@
   ],
   "c": 2,
   "e": "Fevereiro de 2023. As enchentes de Auckland e o Ciclone Gabrielle causaram grandes danos e deslizamentos no país.",
-  "fixo": true
+  "fixo": true,
+  "fontes_ids": [
+   "geonet",
+   "danos"
+  ]
  },
  {
   "q": "Em quantas grandes regiões a Oceania é tradicionalmente dividida?",
@@ -21,10 +25,13 @@
   ],
   "c": 2,
   "e": "Australásia, Melanésia, Micronésia e Polinésia.",
-  "fixo": true
+  "fixo": true,
+  "fontes_ids": [
+   "m49"
+  ]
  },
  {
-  "q": "Quanto a Nova Zelândia aqueceu em cerca de um século?",
+  "q": "Quanto a Nova Zelândia aqueceu entre 1909 e 2016?",
   "o": [
    "≈0,3 °C",
    "≈1,1 °C",
@@ -32,8 +39,12 @@
    "≈4,0 °C"
   ],
   "c": 1,
-  "e": "Aproximadamente 1,1 °C, segundo o Ministry for the Environment.",
-  "fixo": true
+  "e": "Aproximadamente 1,1 °C nesse recorte histórico, segundo o Ministério do Meio Ambiente. O relatório de 2026 estima 1,36 °C desde 1909 até 2025.",
+  "fixo": true,
+  "fontes_ids": [
+   "clima-antigo",
+   "clima2026"
+  ]
  },
  {
   "q": "Qual tratado de 1840 é marco da relação entre a Coroa e os Māori?",
@@ -44,10 +55,13 @@
    "Paris"
   ],
   "c": 2,
-  "e": "O Tratado de Waitangi (Te Tiriti o Waitangi)."
+  "e": "O Tratado de Waitangi (Te Tiriti o Waitangi).",
+  "fontes_ids": [
+   "tratado"
+  ]
  },
  {
-  "q": "Como a Climate Change Commission avalia o ritmo da adaptação na Nova Zelândia?",
+  "q": "Como a Climate Change Commission avaliou a adaptação em 2024?",
   "o": [
    "Mais rápido que o necessário",
    "Concluída",
@@ -55,18 +69,24 @@
    "Não avaliado"
   ],
   "c": 2,
-  "e": "A adaptação avança mais lentamente que o necessário."
+  "e": "A avaliação de 2024 indicava adaptação abaixo da escala e do ritmo necessários.",
+  "fontes_ids": [
+   "adaptacao"
+  ]
  },
  {
   "q": "Por que ilhas baixas do Pacífico estão especialmente expostas às mudanças climáticas?",
   "o": [
    "Porque são as maiores emissoras de gases de efeito estufa do mundo",
-   "Elevação do mar, erosão e ciclones, apesar de emitirem pouco",
+   "Elevação do mar, erosão e tempestades em zonas costeiras baixas",
    "Porque não há comunidades que dependam do litoral",
    "Porque o clima tropical impede qualquer adaptação"
   ],
   "c": 1,
-  "e": "Nações de atóis e ilhas baixas emitem muito pouco, mas sofrem cedo com subida do mar, erosão e eventos extremos."
+  "e": "A elevação do mar e tempestades podem ampliar a inundação costeira e ameaçar água doce e infraestrutura.",
+  "fontes_ids": [
+   "ipcc"
+  ]
  },
  {
   "q": "Na metáfora da simulação de tempestade, o que faz a diferença entre as duas casas?",
@@ -77,7 +97,11 @@
    "O fato de uma das casas ser bem mais antiga que a outra"
   ],
   "c": 2,
-  "e": "O evento é o mesmo; o que muda é a capacidade de enfrentar e se recuperar — renda, moradia, infraestrutura, território e acesso a serviços."
+  "e": "O evento é o mesmo; o que muda é a capacidade de enfrentar e se recuperar — renda, moradia, infraestrutura, território e acesso a serviços.",
+  "fontes_ids": [
+   "idmc",
+   "adaptacao"
+  ]
  },
  {
   "q": "Qual destas é uma medida de adaptação citada no projeto?",
@@ -88,18 +112,25 @@
    "Construir apenas em zonas de alto risco de enchente"
   ],
   "c": 1,
-  "e": "Restaurar áreas úmidas, florestas e dunas reduz o impacto de enchentes e ondas. Outras medidas incluem planejar onde construir e incluir iwi e hapū no planejamento."
+  "e": "A restauração de ecossistemas pode reduzir riscos conforme o contexto. Outras medidas incluem planejamento territorial e participação das comunidades.",
+  "fontes_ids": [
+   "ipcc-adaptacao"
+  ]
  },
  {
-  "q": "Quais regiões da Nova Zelândia foram especialmente atingidas pelo Ciclone Gabrielle?",
+  "q": "Qual ilha foi atingida pelo Ciclone Gabrielle em 2023, conforme o estudo?",
   "o": [
    "Apenas a Ilha Sul",
-   "Litoral norte e leste da Ilha Norte",
-   "Somente Auckland e Wellington",
-   "Apenas áreas desabitadas do interior do país"
+   "Ilha Norte",
+   "Somente ilhas fora da Nova Zelândia",
+   "Nenhuma região da Nova Zelândia"
   ],
   "c": 1,
-  "e": "O ciclone atingiu sobretudo o litoral norte e leste da Ilha Norte, incluindo Hawke's Bay, Tairāwhiti e Northland."
+  "e": "A Ilha Norte sofreu danos e deslizamentos, com impactos relevantes nas regiões costeiras.",
+  "fontes_ids": [
+   "geonet",
+   "deslizamentos"
+  ]
  },
  {
   "q": "Segundo a ideia central do projeto, o clima muda para todos, mas…",
@@ -110,6 +141,10 @@
    "a adaptação já está concluída em todos os países do mundo hoje"
   ],
   "c": 2,
-  "e": "O clima muda para todos, mas a capacidade de se proteger e se recuperar depende de renda, moradia, infraestrutura, território e acesso a serviços — reforçando desigualdades existentes."
+  "e": "O clima muda para todos, mas a capacidade de se proteger e se recuperar depende de renda, moradia, infraestrutura, território e acesso a serviços — reforçando desigualdades existentes.",
+  "fontes_ids": [
+   "idmc",
+   "adaptacao"
+  ]
  }
 ]

@@ -41,6 +41,9 @@ class BrowserTests(unittest.TestCase):
     def open(self, section="inicio"):
         self.page.goto(self.url + "#" + section)
         expect(self.page.locator("#app h1")).to_be_visible()
+        expect(self.page.locator("#app")).to_have_attribute("data-section",section.split("/")[0])
+        if section.startswith("nova-zelandia/"):
+            expect(self.page.locator("nav.sub a[aria-current=true]")).to_have_attribute("href","#"+section)
 
     def section(self, section):
         self.page.locator(f'#nav a[href="#{section}"]').click()
@@ -114,3 +117,37 @@ class BrowserTests(unittest.TestCase):
         self.page.locator("#pl").click()
         expect(self.page.locator("#sl")).to_have_value("100")
         self.assertEqual(self.errors, [])
+
+    def test_mapa_contornos_locais_e_nauru(self):
+        self.open("oceania")
+        expect(self.page.locator("#mapa .geo path")).to_have_count(14)
+        self.page.locator('#mapa button[data-r="micronesia"]').click()
+        self.page.locator('#mapa .mp button[data-l="nauru"]').click()
+        expect(self.page.locator("#mapa .mp h3")).to_have_text("Nauru")
+        self.assertEqual(self.errors, [])
+
+    def test_fontes_dos_indicadores_e_quiz(self):
+        self.open("nova-zelandia/economia")
+        expect(self.page.locator(".dados")).to_contain_text("1,5%")
+        expect(self.page.locator(".dados")).to_contain_text("0,326")
+        expect(self.page.locator(".dados").get_by_role("link").first).to_have_attribute("href", "https://www.stats.govt.nz/news/economic-snapshot-fuel-prices-fall-in-september-2026-quarter-but-remain-higher-than-a-year-ago/")
+        self.section("quiz")
+        question=json.loads((ROOT/"data/quiz.json").read_text(encoding="utf-8"))[0]
+        self.page.get_by_role("button",name=question["o"][question["c"]],exact=True).click()
+        expect(self.page.locator(".fb .source-links a").first).to_be_visible()
+        self.assertEqual(self.errors, [])
+
+    def test_capturas_para_homologacao(self):
+        output=ROOT/"preview"
+        output.mkdir(exist_ok=True)
+        for name,width,height,section in [
+            ("home-desktop",1440,1000,"inicio"),("home-mobile",390,844,"inicio"),
+            ("mapa-mobile",390,844,"oceania"),("economia-desktop",1440,1000,"nova-zelandia/economia"),
+            ("clima-desktop",1440,1000,"clima"),("desigualdade-mobile",390,844,"desigualdade")]:
+            self.page.set_viewport_size({"width":width,"height":height})
+            self.open(section)
+            if section=="inicio":
+                expect(self.page.locator(".cover img")).to_have_js_property("complete",True)
+            if section=="oceania":
+                expect(self.page.locator("#mapa .geo path")).to_have_count(14)
+            self.page.screenshot(path=str(output/(name+".png")),full_page=True,animations="disabled")

@@ -21,6 +21,6 @@ function renderQuiz(box,Q){const n=Q.length;
   const i=QZ.i,q=Q[i],a=QZ.resp[i],feito=a!==undefined;
   box.innerHTML=`<div class="qp" role="progressbar" aria-label="Progresso do quiz" aria-valuemin="0" aria-valuemax="${n}" aria-valuenow="${i+(feito?1:0)}"><i style="width:${(i+(feito?1:0))/n*100}%"></i></div><p class="draft">Pergunta ${i+1} de ${n}</p><p class="q" id="question" tabindex="-1">${q.q}</p>`;
   quizOrdem(Q)[i].forEach(k=>{const t=q.o[k];const b=document.createElement('button');b.className='opt'+(feito?(k===q.c?' ok':k===a?' no':''):'');b.textContent=t;b.disabled=feito;b.onclick=()=>{if(quizResponder(Q,k)){draw();const x=box.querySelector('#nx');x&&x.focus()}};box.append(b)});
-  if(feito){const f=document.createElement('div');f.className='fb';f.setAttribute('role','status');f.innerHTML=`<b>${a===q.c?'Correto!':'Não foi dessa vez.'}</b> ${q.e}<br>`;
+  if(feito){const f=document.createElement('div');f.className='fb';f.setAttribute('role','status');f.innerHTML=`<b>${a===q.c?'Correto!':'Não foi dessa vez.'}</b> ${esc(q.e)}${sources(q.fontes_ids)}`;
    const nx=document.createElement('button');nx.className='go';nx.id='nx';nx.textContent=i<n-1?'Próxima':'Ver resultado';nx.onclick=()=>{if(quizAvancar(Q)){draw();box.querySelector('#question')?.focus()}};f.append(nx);box.append(f)}};
  draw()}

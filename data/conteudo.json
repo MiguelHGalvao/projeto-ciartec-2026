@@ -13,7 +13,7 @@
  "oceania": {
   "lead": "Uma região de oceano, ilhas e povos muito diferentes entre si.",
   "texto": [
-   "A Oceania costuma ser dividida em quatro grandes regiões:"
+   "A classificação estatística M49 da ONU divide a Oceania em quatro sub-regiões: Austrália e Nova Zelândia (aqui chamada Australásia), Melanésia, Micronésia e Polinésia. O mapa seleciona 14 países soberanos; não inclui todos os territórios."
   ],
   "regioes": [
    [
@@ -30,19 +30,20 @@
    ],
    [
     "Polinésia",
-    "Samoa, Tonga, Tuvalu e outras ilhas, num triângulo que vai do Havaí à Nova Zelândia"
+    "inclui Samoa, Tonga e Tuvalu; Polinésia também designa uma região cultural mais ampla"
    ]
   ],
   "texto2": [
-   "Em ilhas baixas do Pacífico, a elevação do nível do mar, a erosão e os ciclones são ameaças diretas. Essas nações emitem muito pouco gás de efeito estufa, mas sentem os efeitos cedo.",
-   "A Nova Zelândia é o nosso estudo de caso: um país de renda alta, com instituições fortes e uma população Māori numerosa. Na classificação da ONU ela está na Australásia, mas também é o vértice sudoeste da Polinésia."
+   "Em ilhas baixas do Pacífico, a elevação do nível do mar, inundação costeira, erosão e tempestades aumentam riscos para moradias, infraestrutura e água doce. Os riscos e a capacidade de adaptação variam entre ilhas.",
+   "A Nova Zelândia é nosso estudo de caso; na classificação M49 integra a sub-região Austrália e Nova Zelândia. A região do Pacífico possui grande diversidade de povos e línguas."
   ],
   "mais": [
    "Há grande diferença entre países da região em renda, infraestrutura e capacidade de adaptação."
   ],
-  "bruta": [
-   "IPCC: confirmar impactos específicos por sub-região",
-   "UNESCO: confirmar texto sobre diversidade cultural"
+  "texto_fontes": [
+   "m49",
+   "ipcc",
+   "unesco"
   ]
  },
  "nz": {
@@ -51,7 +52,6 @@
    {
     "id": "sociedade",
     "t": "Sociedade",
-    "quem": "Isabelly Lavínia",
     "lead": "Os povos Māori são parte central da história do país, e os indicadores sociais mostram diferenças entre grupos.",
     "dados": [
      {
@@ -60,7 +60,11 @@
       "periodo": "Censo 2023",
       "definicao": "Pessoas que se identificam com a etnia Māori. É possível declarar mais de uma etnia.",
       "fonte": "Stats NZ",
-      "status": "publicado"
+      "status": "publicado",
+      "fontes_ids": [
+       "censo",
+       "conceitos"
+      ]
      },
      {
       "valor": "978.246",
@@ -68,15 +72,22 @@
       "periodo": "Censo 2023",
       "definicao": "Pessoas de ascendência Māori (19,6% da população). A ascendência vem da genealogia, e a etnia é uma identificação cultural da própria pessoa.",
       "fonte": "Stats NZ",
-      "status": "publicado"
+      "status": "publicado",
+      "fontes_ids": [
+       "censo",
+       "conceitos"
+      ]
      },
      {
       "valor": "4.993.923",
       "unidade": "pessoas",
       "periodo": "Censo de 7/3/2023",
-      "definicao": "Contagem de residentes habituais do Censo. A estimativa oficial da população foi de 5,34 milhões em março de 2024.",
+      "definicao": "Contagem censitária de residentes habituais; não uma estimativa populacional corrente.",
       "fonte": "Stats NZ",
-      "status": "publicado"
+      "status": "publicado",
+      "fontes_ids": [
+       "censo"
+      ]
      },
      {
       "valor": "73,7 / 78,0",
@@ -84,7 +95,11 @@
       "periodo": "2022–2024",
       "definicao": "Expectativa de vida ao nascer de homens e mulheres Māori. Na média nacional, 80,1 e 83,5 anos no mesmo período.",
       "fonte": "Stats NZ",
-      "status": "publicado"
+      "status": "publicado",
+      "fontes_ids": [
+       "vida",
+       "saude"
+      ]
      },
      {
       "valor": "24,2%",
@@ -92,19 +107,25 @@
       "periodo": "Censo 2023",
       "definicao": "Parcela que vivia nas áreas de maior privação (decil 10 do índice NZDep2023, que mede a privação por área e não por pessoa).",
       "fonte": "Lacey (2026), Kōtuitui",
-      "status": "publicado"
+      "status": "publicado",
+      "fontes_ids": [
+       "lacey",
+       "saude"
+      ]
      }
     ],
     "texto": [
-     "O te reo Māori é língua oficial desde 1987, junto com o inglês e a língua de sinais neozelandesa.",
+     "O te reo Māori é reconhecido como língua oficial desde 1987. A língua de sinais neozelandesa e o inglês também são reconhecidos como oficiais.",
      "Entre os residentes, 67,8% declaram etnia europeia, 17,3% asiática e 8,9% dos povos do Pacífico. Como a pessoa pode indicar mais de uma etnia, os percentuais somam mais de 100%."
     ],
-    "bruta": []
+    "texto_fontes": [
+     "lingua",
+     "censo"
+    ]
    },
    {
     "id": "politica",
     "t": "Política",
-    "quem": "Arthur + Naely",
     "lead": "Democracia representativa e monarquia constitucional, com Parlamento de câmara única.",
     "dados": [
      {
@@ -113,7 +134,10 @@
       "periodo": "sistema em vigor",
       "definicao": "No sistema MMP o eleitor vota em um candidato local e em um partido.",
       "fonte": "NZ Parliament",
-      "status": "publicado"
+      "status": "publicado",
+      "fontes_ids": [
+       "mmp"
+      ]
      },
      {
       "valor": "120",
@@ -121,7 +145,11 @@
       "periodo": "normalmente",
       "definicao": "Tamanho usual da House of Representatives; pode haver cadeiras extras.",
       "fonte": "NZ Parliament",
-      "status": "publicado"
+      "status": "publicado",
+      "fontes_ids": [
+       "mmp",
+       "eleicao"
+      ]
      },
      {
       "valor": "1840",
@@ -129,36 +157,48 @@
       "periodo": "Tratado de Waitangi",
       "definicao": "Tratado entre a Coroa e chefes Māori, base da relação entre eles.",
       "fonte": "Ministry of Justice",
-      "status": "publicado"
+      "status": "publicado",
+      "fontes_ids": [
+       "tratado"
+      ]
      },
      {
       "valor": "33",
       "unidade": "deputados",
       "periodo": "Eleição de 2023",
-      "definicao": "Deputados de ascendência Māori após o resultado final (eram 27 na noite da eleição). Cerca de 27% da Casa, o maior número já noticiado.",
+      "definicao": "Deputados de ascendência Māori no resultado de 2023 (33 de 122, cerca de 27%), segundo Māori Law Review. Não representa a composição atual.",
       "fonte": "Electoral Commission; Māori Law Review",
-      "status": "publicado"
+      "status": "publicado",
+      "fontes_ids": [
+       "representacao"
+      ]
      }
     ],
     "texto": [
      "Pessoas de descendência Māori podem escolher entre o registro eleitoral Māori e o geral.",
      "O voto não é obrigatório, mas o registro é obrigatório para quem pode votar."
     ],
-    "bruta": []
+    "texto_fontes": [
+     "registro",
+     "maori-voto"
+    ]
    },
    {
     "id": "economia",
     "t": "Economia",
-    "quem": "Miguel",
     "lead": "Economia de renda alta, ligada às exportações, sobretudo de alimentos.",
     "dados": [
      {
-      "valor": "1,7%",
-      "unidade": "ao ano",
-      "periodo": "Trimestre jun./2026",
-      "definicao": "Variação do PIB em relação ao mesmo trimestre do ano anterior. Contra o trimestre anterior, +0,2%.",
+      "valor": "1,5%",
+      "unidade": "no ano encerrado em junho",
+      "periodo": "Jun./2026 (revisão de dez./2026)",
+      "definicao": "Crescimento real no ano encerrado em junho ante o ano anterior; no trimestre, 0,0%. A divulgação original trazia 1,7% e +0,2%.",
       "fonte": "Stats NZ",
-      "status": "publicado"
+      "status": "publicado",
+      "fontes_ids": [
+       "pib-revisado",
+       "pib-jun"
+      ]
      },
      {
       "valor": "NZ$ 64,3 bi",
@@ -166,7 +206,10 @@
       "periodo": "Ano até 30/6/2026",
       "definicao": "Receita prevista de exportações de alimentos e fibras (+6%), dos quais NZ$ 28,6 bi em laticínios. É uma previsão, não o resultado final.",
       "fonte": "MPI (SOPI, jun./2026)",
-      "status": "publicado"
+      "status": "publicado",
+      "fontes_ids": [
+       "mpi"
+      ]
      },
      {
       "valor": "NZ$ 32,5 bi / 32,4 bi",
@@ -174,23 +217,33 @@
       "periodo": "Trimestre jun./2026",
       "definicao": "Exportações e importações de bens e serviços no trimestre (não no ano).",
       "fonte": "Stats NZ",
-      "status": "publicado"
+      "status": "publicado",
+      "fontes_ids": [
+       "comercio"
+      ]
      },
      {
       "valor": "NZ$ 10,7 bi",
       "unidade": "exportações",
       "periodo": "2023",
-      "definicao": "Exportações do setor de tecnologia, o terceiro maior setor exportador do país.",
+      "definicao": "Exportações de tecnologia em 2023 conforme NZTE, que cita Stats NZ; terceiro setor exportador na classificação utilizada pela fonte.",
       "fonte": "Stats NZ, via NZTE",
-      "status": "publicado"
+      "status": "publicado",
+      "fontes_ids": [
+       "tecnologia"
+      ]
      },
      {
       "valor": "NZ$ 36.600",
       "unidade": "por pessoa",
       "periodo": "Censo 2023",
-      "definicao": "Renda pessoal mediana, antes de impostos, de pessoas de ascendência Māori com 15 anos ou mais, nos 12 meses até 31/3/2023. Para todos os adultos, a mediana foi NZ$ 41.500.",
+      "definicao": "Mediana da renda pessoal de pessoas de ascendência Māori de 15 anos ou mais; para a população total, NZ$ 41.500. Ascendência não equivale à etnia.",
       "fonte": "Stats NZ",
-      "status": "publicado"
+      "status": "publicado",
+      "fontes_ids": [
+       "renda",
+       "renda-total"
+      ]
      },
      {
       "valor": "0,31",
@@ -198,14 +251,42 @@
       "periodo": "2020",
       "definicao": "Gini da renda das famílias depois de impostos e transferências. Antes deles, era 0,401. Quanto mais perto de 0, mais igualdade.",
       "fonte": "OECD",
-      "status": "publicado"
+      "status": "publicado",
+      "fontes_ids": [
+       "gini2020"
+      ]
      },
      {
       "valor": "3,67 milhões",
       "unidade": "visitantes",
       "periodo": "Ano até jun./2026",
-      "definicao": "Chegadas de visitantes estrangeiros (+299 mil em um ano). Em junho de 2026, 95% do nível de junho de 2019.",
+      "definicao": "Chegadas de visitantes estrangeiros (+299 mil ante o ano anterior); não pessoas únicas. Junho isolado ficou em 95% de junho de 2019.",
       "fonte": "Stats NZ",
+      "status": "publicado",
+      "fontes_ids": [
+       "turismo"
+      ]
+     },
+     {
+      "valor": "0,326",
+      "unidade": "Gini da renda",
+      "periodo": "2022",
+      "definicao": "Coeficiente apresentado pela OECD em 2026. Não comparar diretamente ao Gini de mercado.",
+      "fonte": "OECD",
+      "fontes_ids": [
+       "oecd2026"
+      ],
+      "status": "publicado"
+     },
+     {
+      "valor": "14,3%",
+      "unidade": "pobreza relativa",
+      "periodo": "2022",
+      "definicao": "Taxa de pobreza relativa na tabela de indicadores sociais da OECD. Não equivale a privação material.",
+      "fonte": "OECD",
+      "fontes_ids": [
+       "oecd2026"
+      ],
       "status": "publicado"
      }
     ],
@@ -213,14 +294,14 @@
      "Agricultura e pecuária (laticínios, carne, lã e frutas), turismo e tecnologia são setores centrais. O setor de tecnologias digitais, em definição restrita, somou NZ$ 7 bi de valor agregado em 2021.",
      "O coeficiente de Gini mede a desigualdade de renda, de 0 (igualdade total) a 1. A pobreza relativa conta quem vive abaixo de uma fração da renda mediana."
     ],
-    "bruta": [
-     "Gini 0,326 e pobreza relativa 14,3% (OECD): valor e ano não localizados nas bases consultadas"
+    "texto_fontes": [
+     "mbie",
+     "oecd2026"
     ]
    },
    {
     "id": "genero",
     "t": "Gênero",
-    "quem": "Ana Clara",
     "lead": "Igualdade de gênero tem várias dimensões: política, renda e trabalho de cuidado.",
     "dados": [
      {
@@ -229,43 +310,57 @@
       "periodo": "Setembro de 2025",
       "definicao": "Mulheres na Câmara dos Representantes (56 de 123). O valor varia conforme a data.",
       "fonte": "IPU Parline",
-      "status": "publicado"
+      "status": "publicado",
+      "fontes_ids": [
+       "ipu"
+      ]
      },
      {
       "valor": "5,3%",
       "unidade": "diferença",
       "periodo": "Trimestre jun./2026",
-      "definicao": "Diferença entre a mediana do salário por hora de mulheres e homens.",
+      "definicao": "Diferença percentual entre medianas por hora, tendo a mediana masculina como denominador. Não mede salário desigual para trabalho idêntico.",
       "fonte": "Stats NZ",
-      "status": "publicado"
+      "status": "publicado",
+      "fontes_ids": [
+       "salarios"
+      ]
      },
      {
       "valor": "NZ$ 1.280 / 1.538",
       "unidade": "por semana",
       "periodo": "Trimestre jun./2026",
-      "definicao": "Mediana semanal de mulheres e de homens, respectivamente (por gênero, não por etnia).",
+      "definicao": "Medianas semanais de mulheres e homens, respectivamente. Diferenças nas horas trabalhadas e outras características não foram controladas.",
       "fonte": "Stats NZ",
-      "status": "publicado"
+      "status": "publicado",
+      "fontes_ids": [
+       "salarios"
+      ]
      },
      {
       "valor": "18,1% / 10,6%",
       "unidade": "do dia",
-      "periodo": "2009/10",
-      "definicao": "Tempo em trabalho doméstico e de cuidado não remunerado: mulheres e meninas de 10+ anos, e homens e meninos de 10+. Dado mais recente da pesquisa nacional de uso do tempo.",
+      "periodo": "Dado histórico (ano não explicitado na ficha)",
+      "definicao": "UN Women informa a proporção do tempo em trabalho doméstico e de cuidado não remunerado, pessoas de 10 anos ou mais. O período exato não foi confirmado nesta revisão; não interpretar como dado de 2026.",
       "fonte": "UN Women; Stats NZ",
-      "status": "publicado"
+      "status": "publicado",
+      "fontes_ids": [
+       "cuidado"
+      ]
      }
     ],
     "texto": [
      "A diferença salarial por hora compara o salário-hora mediano de mulheres e homens.",
      "O trabalho não remunerado, como tarefas domésticas e cuidado de pessoas, costuma recair mais sobre as mulheres."
     ],
-    "bruta": []
+    "texto_fontes": [
+     "salarios",
+     "cuidado"
+    ]
    },
    {
     "id": "educacao",
     "t": "Educação",
-    "quem": "Gabriel",
     "lead": "Escola gratuita e obrigatória, com apoio dirigido a quem enfrenta mais barreiras.",
     "dados": [
      {
@@ -274,7 +369,10 @@
       "periodo": "educação obrigatória",
       "definicao": "Faixa etária em que a escolarização é obrigatória.",
       "fonte": "Ministry of Education",
-      "status": "publicado"
+      "status": "publicado",
+      "fontes_ids": [
+       "escola"
+      ]
      },
      {
       "valor": "5–19",
@@ -282,15 +380,21 @@
       "periodo": "educação estatal gratuita",
       "definicao": "Para cidadãos e residentes permanentes.",
       "fonte": "Ministry of Education",
-      "status": "publicado"
+      "status": "publicado",
+      "fontes_ids": [
+       "escola-gratis"
+      ]
      },
      {
       "valor": "37",
       "unidade": "fatores",
       "periodo": "Desde 2023",
-      "definicao": "O Equity Index (EQI) considera 37 fatores socioeconômicos para medir as barreiras dos estudantes e distribuir o financiamento de equidade.",
+      "definicao": "O EQI usa 37 variáveis associadas a barreiras socioeconômicas para orientar o financiamento de equidade. Não é nota de qualidade da escola.",
       "fonte": "Ministry of Education",
-      "status": "publicado"
+      "status": "publicado",
+      "fontes_ids": [
+       "eqi"
+      ]
      },
      {
       "valor": "501 / 479 / 504",
@@ -298,24 +402,31 @@
       "periodo": "PISA 2022",
       "definicao": "Leitura, matemática e ciências aos 15 anos, todas acima da média da OECD (476, 472 e 485).",
       "fonte": "OECD",
-      "status": "publicado"
+      "status": "publicado",
+      "fontes_ids": [
+       "oecd2026"
+      ]
      },
      {
       "valor": "395.095",
       "unidade": "estudantes",
       "periodo": "2025",
-      "definicao": "Matriculados em instituições de ensino superior, 1,1% a menos que em 2024. 66% dos adultos têm qualificação superior, contra 58% em 2005.",
+      "definicao": "Estudantes matriculados em estudo formal em instituições de ensino terciário, 1,1% a menos que em 2024. A medida não inclui toda a formação no trabalho.",
       "fonte": "Education Counts",
-      "status": "publicado"
+      "status": "publicado",
+      "fontes_ids": [
+       "terciario"
+      ]
      }
     ],
     "texto": [
      "O ensino básico vai do Year 1 ao 8 (primary) e do 9 ao 13 (secondary).",
-     "Há educação em te reo Māori (Māori-medium). Desde 2023, o Equity Index, que substituiu o sistema de decis, orienta o apoio financeiro às escolas segundo as barreiras socioeconômicas dos estudantes.",
-     "No ensino superior, 72% dos que começam um bacharelado concluem ou avançam em até oito anos, e as taxas de conclusão dos Māori e dos povos do Pacífico melhoraram em 2025."
+     "Há educação em te reo Māori (Māori-medium). Desde 2023, o Equity Index, que substituiu o sistema de decis, orienta o apoio financeiro às escolas segundo as barreiras socioeconômicas dos estudantes."
     ],
-    "bruta": [
-     "PISA mais recente (reportagem de 9/9/2026): ciências 509, matemática 480, leitura 497. Confirmar na OECD antes de publicar"
+    "texto_fontes": [
+     "escola-gratis",
+     "eqi",
+     "terciario"
     ]
    }
   ]
@@ -329,36 +440,59 @@
     "periodo": "1909–2016",
     "definicao": "Aumento medido da temperatura média do ar na Nova Zelândia.",
     "fonte": "Ministry for the Environment",
-    "status": "publicado"
+    "status": "publicado",
+    "fontes_ids": [
+     "clima-antigo"
+    ]
    },
    {
     "valor": "NZ$ 9 a 14,5 bi",
     "unidade": "em danos",
     "periodo": "2023",
-    "definicao": "Estimativa do Treasury para as enchentes de Auckland e o Ciclone Gabrielle somados, incluindo danos segurados e não segurados.",
+    "definicao": "Estimativa de danos aos ativos em ambos os eventos, não custo total de recuperação.",
     "fonte": "Treasury NZ",
-    "status": "publicado"
+    "status": "publicado",
+    "fontes_ids": [
+     "danos"
+    ]
    },
    {
     "valor": "> 300 mil",
     "unidade": "deslizamentos",
     "periodo": "Fev. 2023",
-    "definicao": "Em colinas de Gisborne, Hawke's Bay e Wairarapa (Manaaki Whenua). A GNS Science mapeou mais de 140 mil em detalhe.",
+    "definicao": "Avaliação rápida por satélite nas áreas costeiras de Tairāwhiti/Gisborne, Hawke’s Bay e Wairarapa. GeoNet registra ao menos 140 mil deslizamentos em outro levantamento. Não somar contagens nem interpretar como medidas idênticas.",
     "fonte": "Manaaki Whenua; GNS Science",
+    "status": "publicado",
+    "fontes_ids": [
+     "deslizamentos",
+     "geonet"
+    ]
+   },
+   {
+    "valor": "1,36 °C",
+    "unidade": "de aquecimento",
+    "periodo": "1909–2025",
+    "definicao": "Aumento da temperatura média anual desde o início das medições, conforme relatório ambiental de 2026; período distinto de 1909–2016.",
+    "fonte": "MfE / Stats NZ",
+    "fontes_ids": [
+     "clima2026"
+    ],
     "status": "publicado"
    }
   ],
   "texto": [
-   "A Nova Zelândia aqueceu cerca de 1,1 °C entre 1909 e 2016. O mar ao redor do país está mais quente, as geleiras encolhem e o regime de chuvas mudou.",
-   "Em fevereiro de 2023, o Ciclone Gabrielle deixou 11 mortos. Somados às enchentes de Auckland, de janeiro, os danos foram estimados pelo Treasury entre NZ$ 9 e 14,5 bilhões.",
-   "O Gabrielle atingiu sobretudo o litoral norte e leste da Ilha Norte, incluindo Hawke's Bay, Tairāwhiti e Northland.",
-   "As projeções oficiais de 2017 apontam elevação do mar de 0,46 a 1,05 metro até 2100, conforme o ritmo de redução das emissões."
+   "O relatório ambiental de 2026 estima aumento de 1,36 °C desde 1909 até 2025. O recorte histórico de 1909–2016 era de aproximadamente 1,1 °C.",
+   "As enchentes de Auckland e o Ciclone Gabrielle atingiram a Ilha Norte em 2023, com severos danos e deslizamentos.",
+   "O relatório de 2026 projeta aquecimento de 0,75 a 1,2 °C até meados do século, relativo a 1995–2014, conforme cenários. Projeta também que o nível absoluto do mar ultrapasse 20 cm acima da mesma referência entre 2045 e 2050. São projeções condicionais, não previsões exatas de cada costa."
   ],
   "mais": [
-   "O Marco Nacional de Adaptação tem quatro pilares. A Climate Change Commission avalia que a adaptação avança mais devagar que o necessário."
+   "Na avaliação independente de 2024, a Climate Change Commission concluiu que a adaptação não ocorria na escala nem no ritmo necessários. Trata-se de uma avaliação datada, não de um indicador em tempo real."
   ],
-  "bruta": [
-   "Our Atmosphere and Climate 2026 (MfE/Stats NZ): aquecimento de 0,75 a 1,2 °C até meados do século e mar mais de 20 cm acima de 1995–2014 entre 2045 e 2050. Conferido só em reportagens: abrir o relatório original"
+  "texto_fontes": [
+   "clima2026",
+   "danos",
+   "geonet",
+   "adaptacao"
   ]
  },
  "des": {
@@ -368,12 +502,12 @@
    [
     "Renda",
     "reserva para se proteger e reconstruir",
-    "dinheiro para reparos e para o tempo sem renda"
+    "pouca reserva para reparos e períodos sem renda"
    ],
    [
     "Moradia",
-    "casa em área segura, bem mantida e segurada",
-    "casa em área de risco, sem seguro ou alugada"
+    "maior possibilidade de morar em local seguro e contratar seguro",
+    "maior exposição quando a moradia está em zona de risco ou não tem seguro"
    ],
    [
     "Infraestrutura",
@@ -391,30 +525,37 @@
     "dependência de serviços que podem parar"
    ],
    [
-    "Povos indígenas",
-    "participação no planejamento e conhecimento local valorizado",
-    "maior exposição quando há desvantagem prévia"
+    "Participação comunitária",
+    "mais acesso às decisões e ao planejamento",
+    "barreiras quando o conhecimento local não é valorizado"
    ]
   ],
   "mais": [
-   "Em Wairoa, cerca de 70% das casas danificadas pelo Gabrielle eram ocupadas por famílias Māori, muitas inquilinas sem seguro. Em Tairāwhiti, 56% dos residentes têm ascendência Māori e dois terços vivem nas áreas de maior privação (Censo 2023).",
-   "Depois do desastre, o governo classificou as áreas: Categoria 1 (segura), Categoria 2 (exige medidas na comunidade ou na propriedade) e Categoria 3 (risco inaceitável à vida). Quem está na Categoria 3 recebe oferta de compra voluntária pelo valor de mercado de 13/2/2023, menos o que o seguro pagou. O custo é dividido entre governo e conselhos.",
-   "Em Hawke's Bay, 287 imóveis ficaram na Categoria 3, e em Auckland 1.008 até fevereiro de 2025. Os seguros pagaram mais de NZ$ 3,18 bi, em mais de 100 mil pedidos."
+   "O IDMC relata que cerca de 70% dos imóveis danificados no distrito de Wairoa eram ocupados por famílias Māori, muitas inquilinas sem seguro. O número descreve imóveis danificados naquele distrito, não todos os imóveis do país.",
+   "O sistema de categorização de terrenos distingue áreas que podem ser reparadas, áreas que exigem mitigação e áreas com risco elevado à vida, em que a compra de propriedades pode ser oferecida.",
+   "Em Auckland, o relatório de 19/02/2025 registrou 1.008 imóveis na Categoria 3 elegíveis para compra. Trata-se de um recorte histórico, não do total atual."
   ],
-  "bruta": []
+  "texto_fontes": [
+   "idmc",
+   "auckland",
+   "saude"
+  ]
  },
  "sol": {
   "lead": "Adaptar bem significa proteger quem tem menos margem para se recuperar.",
   "lista": [
    "Planejar onde construir e, em casos extremos, retirar moradias de zonas de risco.",
-   "Restaurar áreas úmidas, florestas e dunas, que reduzem o impacto de enchentes e ondas.",
+   "Restaurar áreas úmidas, florestas e dunas, que podem reduzir riscos de enchentes e ondas conforme as condições locais.",
    "Investir em estradas, energia e comunicação que continuem funcionando em emergências.",
    "Incluir comunidades e grupos Māori (iwi e hapū) no planejamento local."
   ],
   "mais": [
-   "Na prática, a retirada gerenciada foi a compra voluntária de casas em áreas de risco inaceitável, com custo dividido entre governo e conselhos.",
-   "No dia a dia: kit de emergência, rotas de evacuação e atenção a vizinhos vulneráveis."
+   "A retirada planejada e a compra voluntária de propriedades são algumas estratégias possíveis em zonas de risco elevado. A escolha depende das condições e do planejamento local."
   ],
-  "bruta": []
+  "texto_fontes": [
+   "ipcc-adaptacao",
+   "idmc",
+   "adaptacao"
+  ]
  }
 }

@@ -162,3 +162,7 @@ nav.pn{gap:20px;flex-wrap:wrap}
 @media(max-width:420px){.path-grid,dl.dados,ul.reg{grid-template-columns:1fr}.path-card{min-height:112px}.hero h1{font-size:2.65rem}h1{font-size:2.65rem}.brand-mark{width:30px;height:30px}.hero-lead{font-size:1rem}.foot{font-size:.8rem}.sim,.mapa,#qz{padding:12px}.btn{font-size:.94rem}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;scroll-behavior:auto!important;transition-duration:.001ms!important}}
 @media(max-width:360px){nav.main a{font-size:.69rem;overflow-wrap:anywhere}}
+.source-links{font-size:.79rem;line-height:1.5;display:block;overflow-wrap:anywhere}
+.source-links a{color:var(--teal)}
+.section-sources{padding:10px 0;border-top:1px solid var(--rule);color:var(--mut);margin-top:12px}
+.fb .section-sources{margin-top:8px}

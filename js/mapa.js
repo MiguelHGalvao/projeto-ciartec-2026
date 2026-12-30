@@ -1,15 +1,6 @@
-/* Mapa da Oceania em SVG puro, sem biblioteca de mapas e sem chave de API.
-   Contornos: assets/geo/oceania.geojson (local, gerado por analysis/preparar_mapa.py);
-   se não existir, usa o TopoJSON público world-atlas (Natural Earth, domínio público) via jsDelivr. */
-const CDN_TOPO='https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json';
-/* No world-atlas 50m, territórios (ex.: Ashmore e Cartier) repetem o código ISO do país-mãe (Austrália, 036).
-   Por isso o casamento é feito primeiro pelo NOME em inglês; só sem nome igual usa o código, e entre candidatos fica o de maior geometria. */
+/* Contornos locais Natural Earth 1:50m; nenhuma requisição geográfica externa. */
 const nPts=pl=>pl.reduce((s,po)=>s+po.reduce((t,r)=>t+r.length,0),0);
 function escolhe(L,itens){const out={};L.forEach(p=>{let c=itens.filter(i=>i.nome&&i.nome.toLowerCase()===p.en.toLowerCase());if(!c.length)c=itens.filter(i=>i.id===p.iso);if(c.length)out[p.id]=c.reduce((a,b)=>nPts(b.polys)>nPts(a.polys)?b:a).polys});return out}
-function topoPolys(t,L){const sc=t.transform.scale,tr=t.transform.translate,A=t.arcs.map(a=>{let x=0,y=0;return a.map(p=>{x+=p[0];y+=p[1];return[x*sc[0]+tr[0],y*sc[1]+tr[1]]})});
- const ring=ix=>{let o=[];ix.forEach(i=>{const a=i<0?A[~i].slice().reverse():A[i];o=o.concat(o.length?a.slice(1):a)});return o},itens=[];
- t.objects.countries.geometries.forEach(g=>{const id=g.id==null?'':String(g.id).padStart(3,'0'),nome=g.properties&&g.properties.name;
-  if(L.some(p=>p.iso===id||(nome&&p.en.toLowerCase()===nome.toLowerCase())))itens.push({id,nome,polys:(g.type==='Polygon'?[g.arcs]:g.arcs).map(po=>po.map(ring))})});return escolhe(L,itens)}
 function geoPolys(g,L){return escolhe(L,g.features.map(f=>({id:f.properties.iso,nome:f.properties.name,polys:f.geometry.type==='Polygon'?[f.geometry.coordinates]:f.geometry.coordinates})))}
 function initMapa(box,M){if(!box)return()=>{};
  const controller=new AbortController();let active=true,observer=null;
@@ -42,10 +33,11 @@ function initMapa(box,M){if(!box)return()=>{};
   let a=1e9,b=-1e9,c=1e9,d=-1e9;pl.forEach(po=>po.forEach(r=>r.forEach(q=>{const x=q[0]<0?q[0]+360:q[0];a=Math.min(a,x);b=Math.max(b,x);c=Math.min(c,q[1]);d=Math.max(d,q[1])})));bb[p.id]=[a,d,b,c];
   const e=document.createElementNS(NS,'path');e.setAttribute('d',pl.map(po=>po.map(r=>'M'+r.map(c=>X(c[0]).toFixed(1)+' '+Y(c[1]).toFixed(1)).join('L')+'Z').join('')).join(''));
   e.setAttribute('class','c r-'+p.regiao+(p.id==='nova-zelandia'?' nz':''));e.dataset.id=p.id;e.onclick=()=>pick(p.id);geo.append(e)});
-  fim=true;if(falta.length)console.warn('[mapa] sem contorno:',falta.join(', '));paint();info();if(DEV&&falta.length)mp.insertAdjacentHTML('beforeend','<p class="reg">[dev] sem contorno: '+falta.join(', ')+'</p>')}
+  fim=true;if(falta.length)console.warn('[mapa] sem contorno:',falta.join(', '));paint();info();if(falta.length)mp.insertAdjacentHTML('beforeend','<p class="reg">Sem contorno: '+falta.join(', ')+'</p>')}
  view(null);paint();info();
  if(window.ResizeObserver){observer=new ResizeObserver(()=>paint());observer.observe(svg)}
  const options={signal:controller.signal};
  fetch('assets/geo/oceania.geojson',options).then(r=>{if(!r.ok)throw new Error('Contorno local indisponível');return r.json()}).then(g=>geoPolys(g,M.locais))
-  .catch(err=>{if(!active)throw err;return fetch(CDN_TOPO,options).then(r=>{if(!r.ok)throw new Error('Contorno remoto indisponível');return r.json()}).then(t=>topoPolys(t,M.locais))}).then(build).catch(()=>{if(!active)return;fim=true;info();if(DEV)mp.insertAdjacentHTML('beforeend','<p class="reg">[dev] Contornos indisponíveis: rode analysis/preparar_mapa.py.</p>')});
+  .then(build).catch(()=>{if(!active)return;fim=true;info();const note=document.createElement('p');note.className='reg';note.textContent='Contornos indisponíveis; os marcadores aproximados continuam acessíveis.';mp.append(note)});
+
  return()=>{active=false;controller.abort();if(observer)observer.disconnect()}}
