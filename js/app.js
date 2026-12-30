@@ -1,13 +1,18 @@
 const DEV=/[?&]dev/.test(location.search),$=s=>document.querySelector(s);
 const ORDER=[['inicio','Início'],['oceania','Oceania'],['nova-zelandia','Nova Zelândia'],['clima','Clima'],['desigualdade','Desigualdade'],['solucoes','Soluções'],['quiz','Quiz'],['fontes','Fontes']];
 let C,Q,F,MP,GR;
-Promise.all(['conteudo','quiz','fontes','mapa','graficos'].map(n=>fetch('data/'+n+'.json').then(r=>r.json()))).then(([c,q,f,m,g])=>{C=c;Q=q;F=f;MP=m;GR=g;
+let disposeView=()=>{};
+Promise.all(['conteudo','quiz','fontes','mapa','graficos'].map(n=>fetch('data/'+n+'.json').then(r=>{if(!r.ok)throw new Error('Dados indisponíveis: '+n);return r.json()}))).then(([c,q,f,m,g])=>{C=c;Q=q;F=f;MP=m;GR=g;
  $('#nav').innerHTML=ORDER.map(o=>`<a href="#${o[0]}">${o[1]}</a>`).join('');addEventListener('hashchange',render);render()})
  .catch(()=>{$('#app').innerHTML='<div class="w"><p>Não foi possível carregar o conteúdo. Recarregue a página.</p></div>'});
 const fig=(k,c='')=>{const m=C.imagens[k];if(!m)return'';const cr=m.credit?`<span>Foto: ${m.source?`<a href="${m.source}" rel="noopener">${m.credit}</a>`:m.credit}</span>`:'';
  return `<figure class="ph ${c}" data-need="${m.need}"><div class="ph-box"><img src="${m.src}" alt="${m.alt}" ${k==='inicio'?'':'loading="lazy"'} decoding="async"></div><figcaption>${m.caption||''}${cr}</figcaption></figure>`};
 const dl=a=>{const l=a.filter(d=>d.status==='publicado'||DEV);return l.length?`<dl class="dados">${l.map(d=>`<div class="${d.status==='publicado'?'':'pend'}"><dt><b>${d.valor}</b><small>${d.unidade} · ${d.periodo}</small></dt><dd>${d.definicao}<cite>Fonte: ${d.fonte}</cite></dd></div>`).join('')}</dl>`:''};
-const grafico=dim=>GR.filter(g=>g.dimensao===dim&&(g.status==='publicado'||DEV)).map(g=>`<figure class="ph chart" data-need="Gráfico não gerado: rode analysis/analisar_dados.py"><h3>${g.titulo}</h3><p class="pq">${g.pergunta}</p><img src="${g.arquivo}" alt="${g.alt}" loading="lazy"><figcaption>Unidade: ${g.unidade} · Período: ${g.periodo} · Fonte: ${g.fonte}${g.status==='publicado'?'':' · RASCUNHO (não verificado)'}<br>${g.explicacao}</figcaption></figure>`).join('');
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const numberBR=v=>new Intl.NumberFormat('pt-BR',{maximumFractionDigits:2}).format(v);
+const httpsLink=u=>{try{return new URL(u).protocol==='https:'}catch{return false}};
+const chartData=g=>Array.isArray(g.valores)&&g.valores.length?`<details><summary>Consultar dados e fontes do gráfico</summary><div class="tw"><table><caption>${esc(g.titulo)} · ${esc(g.periodo)}</caption><thead><tr><th scope="col">Grupo</th><th scope="col">Subgrupo</th><th scope="col">${esc(g.unidade)}</th></tr></thead><tbody>${g.valores.map(v=>`<tr><th scope="row">${esc(v.grupo)}</th><td>${esc(v.subgrupo)}</td><td>${esc(numberBR(v.valor))}</td></tr>`).join('')}</tbody></table></div>${(g.fontes||[]).filter(httpsLink).map(u=>`<p><a href="${esc(u)}" rel="noopener">Consultar fonte original ↗</a></p>`).join('')}<p>Comparação descritiva dos grupos no período indicado; não demonstra causalidade.</p></details>`:'';
+const grafico=dim=>GR.filter(g=>g.dimensao===dim&&(g.status==='publicado'||DEV)).map(g=>`<figure class="ph chart" data-need="Gráfico não gerado: rode analysis/analisar_dados.py"><h3>${esc(g.titulo)}</h3><p class="pq">${esc(g.pergunta)}</p><img src="${esc(g.arquivo)}" alt="${esc(g.alt)}" loading="lazy"><figcaption>Unidade: ${esc(g.unidade)} · Período: ${esc(g.periodo)} · Fonte: ${esc(g.fonte)}${g.status==='publicado'?'':' · RASCUNHO (não verificado)'}<br>${esc(g.explicacao)}${chartData(g)}</figcaption></figure>`).join('');
 const raw=a=>DEV&&a&&a.length?`<aside class="raw"><b>Pesquisa bruta (não publicada)</b><ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul></aside>`:'';
 const more=a=>a&&a.length?`<details><summary>Saiba mais</summary>${a.map(p=>`<p>${p}</p>`).join('')}</details>`:'';
 const ps=a=>a.map(p=>`<p>${p}</p>`).join('');
@@ -23,10 +28,11 @@ function view(id){let h='';
  else if(id==='quiz')h=`<div class="w"><p class="kick">Quiz</p><h1>Agora é sua vez</h1><div id="qz"></div>`;
  else h=`<div class="w"><p class="kick">Referências</p><h1>Fontes</h1>`+F.map(f=>`<article class="src"><h3>${f.instituicao}</h3><p>${f.sustenta}</p><p class="meta">${f.titulo}${f.ano?' · '+f.ano:''} · <a href="${f.url}" target="_blank" rel="noopener">${new URL(f.url).hostname}</a>${f.acesso?' · Acesso: '+f.acesso:''}</p></article>`).join('');
  const i=ORDER.findIndex(o=>o[0]===id),p=ORDER[i-1],n=ORDER[i+1];
- return h+(id==='inicio'?'':`<nav class="pn" aria-label="Navegação entre seções"><a href="#${p?p[0]:''}">${p?'← '+p[1]:''}</a><a href="#${n?n[0]:''}">${n?n[1]+' →':''}</a></nav>`)+(id==='inicio'?'':'</div>')}
+ return h+(id==='inicio'?'':`<nav class="pn" aria-label="Navegação entre seções">${p?`<a href="#${p[0]}">← ${p[1]}</a>`:''}${n?`<a href="#${n[0]}">${n[1]} →</a>`:''}</nav>`)+(id==='inicio'?'':'</div>')}
 function render(){const id=(location.hash.slice(1).split('/')[0])||'inicio',ok=ORDER.some(o=>o[0]===id)?id:'inicio',app=$('#app');
+ disposeView();disposeView=()=>{};
  app.innerHTML=view(ok);
- app.querySelectorAll('figure.ph img').forEach(im=>{const bad=()=>{const f=im.closest('figure');if(DEV){f.classList.add('miss');f.innerHTML='<div>FOTO PENDENTE: '+f.dataset.need+'</div>'}else f.remove()};im.onerror=bad;if(im.complete&&!im.naturalWidth)bad()});
+ app.querySelectorAll('figure.ph img').forEach(im=>{const bad=()=>{const f=im.closest('figure');if(!f)return;if(f.classList.contains('chart')){im.replaceWith(Object.assign(document.createElement('p'),{textContent:'Gráfico indisponível. Consulte os dados na tabela abaixo.'}));return}if(DEV){f.classList.add('miss');f.innerHTML='<div>FOTO PENDENTE: '+f.dataset.need+'</div>'}else f.remove()};im.onerror=bad;if(im.complete&&!im.naturalWidth)bad()});
  document.querySelectorAll('#nav a').forEach(a=>a.getAttribute('href')==='#'+ok?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  $('#pi').style.width=((ORDER.findIndex(o=>o[0]===ok)+1)/ORDER.length*100)+'%';document.title=ORDER.find(o=>o[0]===ok)[1]+' — Oceanic Clarity';
- if(ok==='quiz')renderQuiz($('#qz'),Q);if(ok==='desigualdade')storm();if(ok==='oceania')initMapa($('#mapa'),MP);scrollTo(0,0);app.focus({preventScroll:true})}
+ if(ok==='quiz')renderQuiz($('#qz'),Q);if(ok==='desigualdade')disposeView=storm();if(ok==='oceania')disposeView=initMapa($('#mapa'),MP);scrollTo(0,0);app.focus({preventScroll:true})}

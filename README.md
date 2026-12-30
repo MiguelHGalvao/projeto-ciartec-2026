@@ -3,6 +3,10 @@
 ## Sobre o projeto
 Experiência digital educativa sobre a **Oceania, com foco na Nova Zelândia**, que parte de uma pergunta: *se o clima muda para todos, por que os impactos não são iguais?* O visitante abre o site pelo QR Code do estande e percorre: Oceania → Nova Zelândia → Clima → Desigualdade → Soluções → Quiz → Fontes.
 
+**[Acessar a apresentação do projeto](https://projeto-ciartec-2026.miguelgalvao.com.br)** · [Metodologia e dados](analysis/README.md) · [Revisão técnica para 2027](docs/REVISAO-2027.md)
+
+Esta é uma experiência educacional colaborativa, não um estudo causal nem um modelo científico de previsão. Os gráficos usam seis observações agregadas com períodos identificados; a simulação é qualitativa e ilustrativa. A revisão de 2027 preserva a trilha, os dados originais, a identidade Oceanic Clarity e os créditos da equipe.
+
 ## Tecnologias
 HTML5, CSS3 e JavaScript puro, com conteúdo em JSON. Sem backend, banco de dados ou framework. O mapa da Oceania é SVG puro, sem biblioteca e **sem chave de API**: os contornos vêm de dados do Natural Earth (domínio público). Depois de gerar e enviar o `assets/geo/oceania.geojson` ao GitHub, o mapa não depende de nenhum serviço externo. Python (Pandas e Matplotlib) é usado **apenas para analisar dados**; nada de Python roda no site.
 
@@ -60,6 +64,17 @@ Cada dado do site tem valor, unidade, período, definição e fonte. Em `data/co
 
 ## Análise de dados
 Python é usado para análise, não no site. **Pandas** organiza e trata os dados de `analysis/dados.csv` e calcula diferenças entre grupos; **Matplotlib** gera os gráficos em `assets/charts/` e `analisar_dados.py` escreve `data/graficos.json`. Um gráfico só é publicado quando todas as linhas estão `verificado` e com período preenchido; os resultados verificados são então lidos pelo frontend. Veja `analysis/README.md` e `VALIDACAO.md`.
+
+### Verificações automatizadas
+
+```sh
+python -m pip install -r analysis/requirements.txt
+python -m unittest discover -s tests -p test_qualidade.py -v
+python analysis/analisar_dados.py
+python analysis/verificar_projeto.py
+```
+
+A CI também verifica a sintaxe JavaScript e testa a navegação, o mapa sem CDN, a simulação, o quiz e os dados tabulares em Chromium a 390 px de largura. O resultado de cada execução fica na aba Actions; alterações não são consideradas homologadas antes de passar pelos testes e pela revisão editorial. Não é necessário adicionar um backend.
 
 ## Quiz
 Dez perguntas objetivas em `data/quiz.json`, com feedback e explicação a cada resposta. As opções são embaralhadas a cada tentativa (exceto nas perguntas numéricas, marcadas com `"fixo": true`). A pontuação é calculada a partir das respostas e fica só na memória da página (sem `localStorage`, sem coleta de dados). O resultado (X/10, percentual e mensagem conforme o desempenho, com a lista do que revisar) aparece só depois da última resposta, e "Refazer o quiz" zera tudo.

@@ -7,10 +7,35 @@
   "unidade": "anos",
   "periodo": "2022–2024",
   "fonte": "Stats NZ",
-  "explicacao": "A média nacional não representa todos os grupos: a expectativa de vida Māori é 6.4 anos menor para homens e 5.5 anos menor para mulheres.",
+  "explicacao": "A expectativa de vida Māori é 6,4 anos menor para homens e 5,5 anos menor para mulheres em relação à média nacional, que inclui a população Māori. O gráfico é descritivo.",
   "arquivo": "assets/charts/expectativa-vida.svg",
-  "alt": "Gráfico de barras: Expectativa de vida: Māori e média nacional",
-  "status": "publicado"
+  "alt": "Gráfico de barras: Expectativa de vida: Māori e média nacional. Valores disponíveis na tabela a seguir.",
+  "status": "publicado",
+  "valores": [
+   {
+    "grupo": "Média nacional",
+    "subgrupo": "Homens",
+    "valor": 80.1
+   },
+   {
+    "grupo": "Média nacional",
+    "subgrupo": "Mulheres",
+    "valor": 83.5
+   },
+   {
+    "grupo": "Māori",
+    "subgrupo": "Homens",
+    "valor": 73.7
+   },
+   {
+    "grupo": "Māori",
+    "subgrupo": "Mulheres",
+    "valor": 78.0
+   }
+  ],
+  "fontes": [
+   "https://www.stats.govt.nz/information-releases/national-and-subnational-period-life-tables-2022-2024/"
+  ]
  },
  {
   "id": "salario-semanal",
@@ -20,9 +45,24 @@
   "unidade": "NZ$ por semana",
   "periodo": "Trimestre de jun./2026",
   "fonte": "Stats NZ",
-  "explicacao": "O salário semanal mediano das mulheres equivale a 83.2% do dos homens (mediana semanal, que difere da diferença por hora).",
+  "explicacao": "A mediana semanal de rendimentos das mulheres equivale a 83,2% da dos homens. A comparação não controla jornada ou ocupação e não equivale à diferença salarial por hora.",
   "arquivo": "assets/charts/salario-semanal.svg",
-  "alt": "Gráfico de barras: Salário semanal mediano por gênero",
-  "status": "publicado"
+  "alt": "Gráfico de barras: Salário semanal mediano por gênero. Valores disponíveis na tabela a seguir.",
+  "status": "publicado",
+  "valores": [
+   {
+    "grupo": "Homens",
+    "subgrupo": "Todos",
+    "valor": 1538.0
+   },
+   {
+    "grupo": "Mulheres",
+    "subgrupo": "Todos",
+    "valor": 1280.0
+   }
+  ],
+  "fontes": [
+   "https://www.stats.govt.nz/information-releases/labour-market-statistics-income-june-2026-quarter/"
+  ]
  }
 ]
