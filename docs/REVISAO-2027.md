@@ -28,3 +28,12 @@ As seis observações estão consistentes com os resultados recuperados das font
 3. Pesquisa: revisar cada indicador e cruzar a definição com a fonte primária; manter período explícito, diferenciar estimativas de dados observados e revisar a contextualização do quiz.
 4. Experiência visual: prototipar melhorias de leitura, orientação no mapa, acessibilidade e versão móvel sem descaracterizar a identidade; validar com a equipe quando necessário.
 5. Só depois de homologar e aprovar, atualizar o portfólio e preparar um estudo de caso sanitizado para a biblioteca de análises. Não publicar bases sem revisão de licenças e privacidade.
+
+## Revisão visual — 30/12/2026
+
+- Reformulação editorial responsiva: nova capa, navegação em grade no celular, visão geral da trilha, componentes de dados, capítulos, quiz e rodapé. Paleta oceânica e detalhes em âmbar preservados; conteúdo, cifras, narrativa e autoria originais mantidos.
+- Capa original gerada com auxílio de IA (OpenAI), ilustrativa e identificada explicitamente como não documental. Não representa um local ou evento real. Arquivo WebP otimizado, 1536 × 1024.
+- As dez fotografias de terceiros de licenciamento não comprovado foram retiradas da versão proposta (preservadas na história Git e na versão original). A fotografia ausente não é mais necessária. Não usar imagens antigas nem promover a proposta sem revisão da equipe.
+- A tipografia passou a utilizar fontes do sistema, evitando chamadas externas de fontes. Indicador de progresso com semântica acessível, tabelas roláveis com foco, links e alvos táteis, movimento reduzido.
+- A geração do contorno local não pôde ser concluída porque o ambiente local não resolveu o DNS do distribuidor. A versão proposta mantém o comportamento anterior de fallback; a pendência de mapa offline e a revisão individual de fontes e perguntas permanecem abertas.
+- A revisão não modifica a atribuição da pesquisa original nem os dados dos gráficos. Não substitui revisão editorial ou homologação da equipe.
